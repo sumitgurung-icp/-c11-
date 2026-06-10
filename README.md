@@ -375,6 +375,9 @@ Website Live
 
 ## 🎯 Final Result
 
+```sudo nano /var/www/html/index.html
+override the block and force Linux to open the editor with full administrator privileges. This ensures you can save (Ctrl + O) and exit (Ctrl + X) without getting the "Permission denied" error.
+
 You successfully:
 
 ✅ Launched an EC2 instance
